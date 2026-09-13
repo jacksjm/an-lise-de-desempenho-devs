@@ -1,0 +1,2 @@
+arquivo_dados,amostras_modelagem,numero_preditores,variavel_alvo,n_repeticoes,test_size,random_state_base,correlacao_pearson,correlacao_spearman,p_pearson,p_spearman
+developer-stats-with-managers.csv,3395,12,Avaliacao_Media,100,0.1,42,0.867626743288876,0.8686796043418877,0.0,0.0
